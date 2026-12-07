@@ -6,7 +6,7 @@ The data set given in the `data/bank-additional/bank-additional-full.csv` repres
 
 One issue with the given data set was the large imbalance in the classes being predicted, with ~88% in the 'no' camp. Given the large imbalance, standard accuracy measurements are misleading and the notebook moves on to explore PR-AUC (Precision Recall Area Under the Curve) as an alternative evaluation metric.
 
-Models were then tuned by adjusting hyperparameters and updated PR-AUC scores compared. The tuned Decision Tree was the most performant model as measured by PR-AUC. This model scored a PR-AUC of 0.2162 on a dataset with 11.28% of records in the positive class (a nearly 1.92x uplift over random guessing). With that result, the following recommendations were made:
+Models were then tuned by adjusting hyperparameters and updated PR-AUC scores compared. The tuned Decision Tree was the most performant model as measured by PR-AUC. This model scored a PR-AUC of 0.2162 on a dataset with 11.28% of records in the positive class (a nearly 1.92x uplift over random guessing). With that result, the following recommendations and next steps were made:
 
 * **Deploy the Tuned Decision Tree:** the bank should use the final, tuned Decision Tree model to score and segment their contact lists, so that telemarketing efforts can be focused on individuals more likely to sign up for term deposit accounts.
 
